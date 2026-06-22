@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE `jadwal` MODIFY `id_jadwal` INTEGER NOT NULL AUTO_INCREMENT;
